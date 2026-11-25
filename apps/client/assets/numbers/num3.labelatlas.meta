@@ -1,0 +1,17 @@
+{
+  "ver": "1.0.0",
+  "importer": "label-atlas",
+  "imported": true,
+  "uuid": "cb4332c8-b248-4b7a-b4b1-86c46268fbba",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "itemWidth": 16,
+    "itemHeight": 21,
+    "startChar": "0",
+    "fontSize": 18.48,
+    "spriteFrameUuid": "3a9db1d8-fbbd-43d9-89f7-e6b18a84a94a@f9941"
+  }
+}

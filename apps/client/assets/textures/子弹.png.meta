@@ -1,0 +1,38 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "b878ae94-b9eb-4bd4-85e1-8212aae18e36",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
+      "displayName": "子弹",
+      "id": "6c48a",
+      "name": "texture",
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36"
+      }
+    }
+  },
+  "userData": {
+    "type": "texture",
+    "hasAlpha": true,
+    "redirect": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a"
+  }
+}

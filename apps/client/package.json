@@ -1,0 +1,15 @@
+{
+  "name": "@jangts/aircraftwars-client",
+  "private": true,
+  "version": "1.0.0",
+  "devDependencies": {
+    "@cocos/creator-types": "3.8.8"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "uuid": "540ae3cd-1f6a-41a6-96e3-7be90c7af4f4",
+  "creator": {
+    "version": "3.8.8"
+  }
+}

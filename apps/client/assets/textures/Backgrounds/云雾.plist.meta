@@ -1,0 +1,379 @@
+{
+  "ver": "1.0.6",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "d0dbf769-2462-4231-88b1-845da83cbc79",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "e7330": {
+      "importer": "sprite-frame",
+      "uuid": "d0dbf769-2462-4231-88b1-845da83cbc79@e7330",
+      "id": "e7330",
+      "name": "背景_0000s_0000_雾1",
+      "displayName": "背景_0000s_0000_雾1",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 1,
+        "width": 1461,
+        "height": 782,
+        "rawWidth": 1461,
+        "rawHeight": 782,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1af93760-023d-41ea-8dc6-0109f359b248@6c48a",
+        "atlasUuid": "d0dbf769-2462-4231-88b1-845da83cbc79"
+      }
+    },
+    "4b647": {
+      "importer": "sprite-frame",
+      "uuid": "d0dbf769-2462-4231-88b1-845da83cbc79@4b647",
+      "id": "4b647",
+      "name": "背景_0000s_0001_雾3",
+      "displayName": "背景_0000s_0001_雾3",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 3055,
+        "width": 1014,
+        "height": 493,
+        "rawWidth": 1014,
+        "rawHeight": 493,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1af93760-023d-41ea-8dc6-0109f359b248@6c48a",
+        "atlasUuid": "d0dbf769-2462-4231-88b1-845da83cbc79"
+      }
+    },
+    "07212": {
+      "importer": "sprite-frame",
+      "uuid": "d0dbf769-2462-4231-88b1-845da83cbc79@07212",
+      "id": "07212",
+      "name": "背景_0000s_0002_雾4",
+      "displayName": "背景_0000s_0002_雾4",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1017,
+        "trimY": 1582,
+        "width": 844,
+        "height": 429,
+        "rawWidth": 844,
+        "rawHeight": 429,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1af93760-023d-41ea-8dc6-0109f359b248@6c48a",
+        "atlasUuid": "d0dbf769-2462-4231-88b1-845da83cbc79"
+      }
+    },
+    "766e5": {
+      "importer": "sprite-frame",
+      "uuid": "d0dbf769-2462-4231-88b1-845da83cbc79@766e5",
+      "id": "766e5",
+      "name": "背景_0000s_0003_雾2",
+      "displayName": "背景_0000s_0003_雾2",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 785,
+        "trimY": 1,
+        "width": 1579,
+        "height": 646,
+        "rawWidth": 1579,
+        "rawHeight": 646,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1af93760-023d-41ea-8dc6-0109f359b248@6c48a",
+        "atlasUuid": "d0dbf769-2462-4231-88b1-845da83cbc79"
+      }
+    },
+    "3fb79": {
+      "importer": "sprite-frame",
+      "uuid": "d0dbf769-2462-4231-88b1-845da83cbc79@3fb79",
+      "id": "3fb79",
+      "name": "背景_0000s_0004_雾5",
+      "displayName": "背景_0000s_0004_雾5",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 1464,
+        "width": 1589,
+        "height": 576,
+        "rawWidth": 1589,
+        "rawHeight": 576,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1af93760-023d-41ea-8dc6-0109f359b248@6c48a",
+        "atlasUuid": "d0dbf769-2462-4231-88b1-845da83cbc79"
+      }
+    },
+    "858de": {
+      "importer": "sprite-frame",
+      "uuid": "d0dbf769-2462-4231-88b1-845da83cbc79@858de",
+      "id": "858de",
+      "name": "背景_0001s_0000_云1",
+      "displayName": "背景_0001s_0000_云1",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1180,
+        "trimY": 3280,
+        "width": 164,
+        "height": 102,
+        "rawWidth": 164,
+        "rawHeight": 102,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1af93760-023d-41ea-8dc6-0109f359b248@6c48a",
+        "atlasUuid": "d0dbf769-2462-4231-88b1-845da83cbc79"
+      }
+    },
+    "82017": {
+      "importer": "sprite-frame",
+      "uuid": "d0dbf769-2462-4231-88b1-845da83cbc79@82017",
+      "id": "82017",
+      "name": "背景_0001s_0001_云6",
+      "displayName": "背景_0001s_0001_云6",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 579,
+        "trimY": 2183,
+        "width": 702,
+        "height": 372,
+        "rawWidth": 702,
+        "rawHeight": 372,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1af93760-023d-41ea-8dc6-0109f359b248@6c48a",
+        "atlasUuid": "d0dbf769-2462-4231-88b1-845da83cbc79"
+      }
+    },
+    "52476": {
+      "importer": "sprite-frame",
+      "uuid": "d0dbf769-2462-4231-88b1-845da83cbc79@52476",
+      "id": "52476",
+      "name": "背景_0001s_0002_云5",
+      "displayName": "背景_0001s_0002_云5",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1017,
+        "trimY": 2428,
+        "width": 850,
+        "height": 381,
+        "rawWidth": 850,
+        "rawHeight": 381,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1af93760-023d-41ea-8dc6-0109f359b248@6c48a",
+        "atlasUuid": "d0dbf769-2462-4231-88b1-845da83cbc79"
+      }
+    },
+    "419c6": {
+      "importer": "sprite-frame",
+      "uuid": "d0dbf769-2462-4231-88b1-845da83cbc79@419c6",
+      "id": "419c6",
+      "name": "背景_0001s_0003_云4",
+      "displayName": "背景_0001s_0003_云4",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 778,
+        "trimY": 1582,
+        "width": 599,
+        "height": 213,
+        "rawWidth": 599,
+        "rawHeight": 213,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1af93760-023d-41ea-8dc6-0109f359b248@6c48a",
+        "atlasUuid": "d0dbf769-2462-4231-88b1-845da83cbc79"
+      }
+    },
+    "5f120": {
+      "importer": "sprite-frame",
+      "uuid": "d0dbf769-2462-4231-88b1-845da83cbc79@5f120",
+      "id": "5f120",
+      "name": "背景_0001s_0004_云3",
+      "displayName": "背景_0001s_0004_云3",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 579,
+        "trimY": 1464,
+        "width": 402,
+        "height": 197,
+        "rawWidth": 402,
+        "rawHeight": 197,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1af93760-023d-41ea-8dc6-0109f359b248@6c48a",
+        "atlasUuid": "d0dbf769-2462-4231-88b1-845da83cbc79"
+      }
+    },
+    "a066b": {
+      "importer": "sprite-frame",
+      "uuid": "d0dbf769-2462-4231-88b1-845da83cbc79@a066b",
+      "id": "a066b",
+      "name": "背景_0001s_0005_云2",
+      "displayName": "背景_0001s_0005_云2",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1017,
+        "trimY": 3280,
+        "width": 260,
+        "height": 161,
+        "rawWidth": 260,
+        "rawHeight": 161,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1af93760-023d-41ea-8dc6-0109f359b248@6c48a",
+        "atlasUuid": "d0dbf769-2462-4231-88b1-845da83cbc79"
+      }
+    }
+  },
+  "userData": {
+    "atlasTextureName": "云雾.png",
+    "format": 3,
+    "textureUuid": "1af93760-023d-41ea-8dc6-0109f359b248@6c48a"
+  }
+}

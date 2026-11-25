@@ -1,0 +1,27 @@
+{
+  "name": "@jangts/aircraftwars-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=../../.env src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node --env-file-if-exists=../../.env dist/main.js",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@koa/bodyparser": "6.1.0",
+    "@koa/router": "15.7.1",
+    "better-sqlite3": "13.2.0",
+    "jose": "6.2.18",
+    "koa": "3.3.0",
+    "koa-static": "5.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "9.6.0",
+    "@types/koa": "3.0.3",
+    "@types/node": "26.6.7",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "@types/koa-static": "4.0.4"
+  }
+}

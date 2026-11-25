@@ -1,0 +1,14 @@
+{
+  "ver": "1.0.7",
+  "importer": "audio-clip",
+  "imported": true,
+  "uuid": "6a197284-834d-4d52-a5b8-9decb6e4818c",
+  "files": [
+    ".json",
+    ".mp3"
+  ],
+  "subMetas": {},
+  "userData": {
+    "downloadMode": 0
+  }
+}

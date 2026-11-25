@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.local/
+.tmp/
+**/dist/
+**/build/
+**/library/
+**/temp/
+**/local/
+.DS_Store

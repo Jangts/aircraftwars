@@ -1,0 +1,149 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "",
+    "_objFlags": 0,
+    "_native": "",
+    "data": {
+      "__id__": 1
+    },
+    "optimizationPolicy": 0,
+    "asyncLoadAssets": false,
+    "readonly": false
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "AudioManager",
+    "_objFlags": 0,
+    "_parent": null,
+    "_children": [],
+    "_active": true,
+    "_components": [
+      {
+        "__id__": 2
+      },
+      {
+        "__id__": 4
+      },
+      {
+        "__id__": 5
+      }
+    ],
+    "_prefab": {
+      "__id__": 3
+    },
+    "_lpos": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_lrot": {
+      "__type__": "cc.Quat",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "_lscale": {
+      "__type__": "cc.Vec3",
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "_layer": 33554432,
+    "_euler": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_id": ""
+  },
+  {
+    "__type__": "f3e75Bgpp5Njq0Dc+XIz5hg",
+    "_name": "",
+    "_objFlags": 0,
+    "node": {
+      "__id__": 1
+    },
+    "_enabled": true,
+    "bgm": {
+      "__uuid__": "f3117dc2-f274-4820-976c-6ff6a88a9e89"
+    },
+    "onButtonClickSound": {
+      "__uuid__": "8c1144ae-653d-4e81-a817-be50471ebaaf"
+    },
+    "onAchieveSound": {
+      "__uuid__": "ec74e240-823f-43ab-b8e7-519828ef7275"
+    },
+    "onResourceReceivedSound": {
+      "__uuid__": "b5d84e8a-1d52-4a8d-bafc-9bb582d8b915"
+    },
+    "onTNTBombSound": {
+      "__uuid__": "6890d2d0-663c-4942-b915-904f55a852e2"
+    },
+    "onBulletShootSound": {
+      "__uuid__": "b9c388d6-6504-4713-87f2-81474bb4b83b"
+    },
+    "onSmallAirExlodingSound": {
+      "__uuid__": "1b67e064-b17b-4997-be7e-a154be407355"
+    },
+    "onMediumAirExlodingSound": {
+      "__uuid__": "6dd63df8-d3ed-4e81-a558-7c0ef01c59f8"
+    },
+    "onBossFlyingSound": {
+      "__uuid__": "6a197284-834d-4d52-a5b8-9decb6e4818c"
+    },
+    "onLargeAirExlodingSound": {
+      "__uuid__": "5cf41b38-633b-46ab-906b-d10b8d0a01a1"
+    },
+    "onGameOverSound": {
+      "__uuid__": "58b98752-0bea-4f32-bce3-5c24140ecc30"
+    },
+    "_id": ""
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "root": {
+      "__id__": 1
+    },
+    "asset": {
+      "__uuid__": "132d49cb-266a-42ec-8d95-2beb87f0fc8e"
+    },
+    "fileId": "11A0zbBIJIjZi8WHfmXIEK",
+    "sync": false
+  },
+  {
+    "__type__": "cc.UITransform",
+    "_name": "",
+    "_objFlags": 0,
+    "node": {
+      "__id__": 1
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "_priority": 0,
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 750,
+      "height": 1624
+    },
+    "_anchorPoint": {
+      "__type__": "cc.Vec2",
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "__type__": "cc.UIOpacity",
+    "_name": "",
+    "_objFlags": 0,
+    "node": {
+      "__id__": 1
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "_opacity": 255
+  }
+]

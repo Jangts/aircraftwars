@@ -1,0 +1,189 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "",
+    "_objFlags": 0,
+    "_native": "",
+    "data": {
+      "__id__": 1
+    },
+    "optimizationPolicy": 0,
+    "asyncLoadAssets": false,
+    "readonly": false
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "PrefabsMap",
+    "_objFlags": 0,
+    "_parent": null,
+    "_children": [],
+    "_active": true,
+    "_components": [
+      {
+        "__id__": 2
+      },
+      {
+        "__id__": 4
+      },
+      {
+        "__id__": 5
+      }
+    ],
+    "_prefab": {
+      "__id__": 3
+    },
+    "_lpos": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_lrot": {
+      "__type__": "cc.Quat",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "_lscale": {
+      "__type__": "cc.Vec3",
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "_layer": 33554432,
+    "_euler": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_id": ""
+  },
+  {
+    "__type__": "0bd59/fUi1Pr5xH0YOzR6dK",
+    "_name": "",
+    "_objFlags": 0,
+    "node": {
+      "__id__": 1
+    },
+    "_enabled": true,
+    "CrossSceneNodePrefabs": [
+      {
+        "__uuid__": "132d49cb-266a-42ec-8d95-2beb87f0fc8e"
+      },
+      {
+        "__uuid__": "df2a93a0-1aac-433b-b5a5-7d83806f7856"
+      },
+      {
+        "__uuid__": "21b6b5bd-8bf9-4fd8-ac75-5e34a411d2fe"
+      },
+      {
+        "__uuid__": "ce31112c-6d2b-4413-a1d1-198b77e7edf3"
+      }
+    ],
+    "AircraftPrefabs": [
+      {
+        "__uuid__": "bb0bd908-b632-4b44-a40b-b9ea33049758"
+      },
+      {
+        "__uuid__": "83834453-ed41-43e7-82c0-4bce68b2257c"
+      },
+      {
+        "__uuid__": "602b98a5-b583-4d44-8b8d-ee80143a823e"
+      },
+      {
+        "__uuid__": "6005a0d0-b255-4791-8c2a-d86faf2ca048"
+      },
+      {
+        "__uuid__": "23b80ad1-0d88-436f-9467-ba9d2b1aef42"
+      }
+    ],
+    "EnemyPrefabs": [
+      {
+        "__uuid__": "f41c7859-6810-49b0-9439-7b5b21f556ce"
+      },
+      {
+        "__uuid__": "d661c228-3576-4636-9fbf-3ab00b60461e"
+      },
+      {
+        "__uuid__": "a38ad16e-b631-46c4-875e-217d5be0ee59"
+      }
+    ],
+    "BulletPrefabs": [
+      {
+        "__uuid__": "9f5eac58-2444-498b-8729-92ba64d30c0d"
+      },
+      {
+        "__uuid__": "40f02456-95a7-4dcf-a852-20f5d3dcc2c3"
+      },
+      {
+        "__uuid__": "067bf648-7c59-4802-93f2-0ae9ef19e79a"
+      },
+      {
+        "__uuid__": "beb6ba34-210c-4647-be1b-f09280395c5c"
+      },
+      {
+        "__uuid__": "d20be1dd-f38a-4050-80cf-a88370530375"
+      },
+      {
+        "__uuid__": "39f84506-c98d-4da7-af11-ee0116d2826b"
+      },
+      {
+        "__uuid__": "5fa8119f-a426-4f0a-8c3d-f2884a89ce27"
+      }
+    ],
+    "ResourcesPrefabs": [
+      {
+        "__uuid__": "2f155512-dd6a-4c70-b596-d17b8b61fc77"
+      },
+      {
+        "__uuid__": "d426ab15-8194-4fde-950c-01f1e99eefe7"
+      }
+    ],
+    "_id": ""
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "root": {
+      "__id__": 1
+    },
+    "asset": {
+      "__uuid__": "d52c9db3-9426-4ed9-bfc3-4f8d00600599"
+    },
+    "fileId": "50NdjJFgtNZrVD0OF+obXZ",
+    "sync": false
+  },
+  {
+    "__type__": "cc.UITransform",
+    "_name": "",
+    "_objFlags": 0,
+    "node": {
+      "__id__": 1
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "_priority": 0,
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 0,
+      "height": 0
+    },
+    "_anchorPoint": {
+      "__type__": "cc.Vec2",
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "__type__": "cc.UIOpacity",
+    "_name": "",
+    "_objFlags": 0,
+    "node": {
+      "__id__": 1
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "_opacity": 255
+  }
+]

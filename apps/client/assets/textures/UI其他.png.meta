@@ -1,0 +1,38 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "61f6dd6b-6f31-4336-b4f0-be31e322be4b",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+      "displayName": "UI其他",
+      "id": "6c48a",
+      "name": "texture",
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b"
+      }
+    }
+  },
+  "userData": {
+    "type": "texture",
+    "hasAlpha": true,
+    "redirect": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a"
+  }
+}

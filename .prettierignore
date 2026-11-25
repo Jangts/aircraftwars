@@ -1,0 +1,8 @@
+node_modules
+.tmp
+.local
+apps/client/assets/**/*.scene
+apps/client/assets/**/*.prefab
+apps/client/assets/**/*.anim
+apps/client/assets/**/*.meta
+apps/server/test

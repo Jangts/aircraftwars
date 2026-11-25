@@ -1,0 +1,26 @@
+{
+  "name": "jangts-aircraftwars-workspace",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev:server": "npm run dev -w @jangts/aircraftwars-server",
+    "build:server": "npm run build -w @jangts/aircraftwars-server",
+    "test": "npm run test -w @jangts/aircraftwars-server",
+    "typecheck:client": "npm run typecheck -w @jangts/aircraftwars-client",
+    "check:assets": "node development/scripts/check-assets.mjs",
+    "check": "npm run typecheck:client && npm run check:assets && npm run build:server && npm test",
+    "build:client": "node development/scripts/build-client.mjs",
+    "build": "npm run build:server && npm run build:client",
+    "start": "npm run start -w @jangts/aircraftwars-server",
+    "format": "prettier --write \"apps/*/src/**/*.ts\" \"apps/client/assets/**/*.ts\" \"development/scripts/*.mjs\" \"docs/*.md\" README.md"
+  },
+  "devDependencies": {
+    "prettier": "3.10.1"
+  }
+}

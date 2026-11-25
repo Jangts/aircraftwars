@@ -1,0 +1,69 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "f35f4ad0-012d-4cd0-9c02-fbbb7071f1c1",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "f35f4ad0-012d-4cd0-9c02-fbbb7071f1c1@6c48a",
+      "displayName": "护盾",
+      "id": "6c48a",
+      "name": "texture",
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "imageUuidOrDatabaseUri": "f35f4ad0-012d-4cd0-9c02-fbbb7071f1c1"
+      }
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "f35f4ad0-012d-4cd0-9c02-fbbb7071f1c1@f9941",
+      "id": "f9941",
+      "displayName": "护盾",
+      "name": "spriteFrame",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 126,
+        "height": 163,
+        "rawWidth": 126,
+        "rawHeight": 163,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "imageUuidOrDatabaseUri": "f35f4ad0-012d-4cd0-9c02-fbbb7071f1c1@6c48a"
+      }
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "hasAlpha": true,
+    "redirect": "f35f4ad0-012d-4cd0-9c02-fbbb7071f1c1@f9941"
+  }
+}

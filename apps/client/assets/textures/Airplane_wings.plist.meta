@@ -1,0 +1,214 @@
+{
+  "ver": "1.0.6",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "6ce1e59a-83e8-4d00-85bb-bb6b6379defa",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "ee9c2": {
+      "importer": "sprite-frame",
+      "uuid": "6ce1e59a-83e8-4d00-85bb-bb6b6379defa@ee9c2",
+      "id": "ee9c2",
+      "name": "Airplane_Glow01",
+      "displayName": "Airplane_Glow01",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 260,
+        "trimY": 2,
+        "width": 256,
+        "height": 256,
+        "rawWidth": 256,
+        "rawHeight": 256,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1251318a-af99-4a6e-ac5b-b551ab46cbf5@6c48a",
+        "atlasUuid": "6ce1e59a-83e8-4d00-85bb-bb6b6379defa"
+      }
+    },
+    "ad56d": {
+      "importer": "sprite-frame",
+      "uuid": "6ce1e59a-83e8-4d00-85bb-bb6b6379defa@ad56d",
+      "id": "ad56d",
+      "name": "Airplane_glow",
+      "displayName": "Airplane_glow",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 251,
+        "trimY": 260,
+        "width": 115,
+        "height": 116,
+        "rawWidth": 115,
+        "rawHeight": 116,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1251318a-af99-4a6e-ac5b-b551ab46cbf5@6c48a",
+        "atlasUuid": "6ce1e59a-83e8-4d00-85bb-bb6b6379defa"
+      }
+    },
+    "0ee76": {
+      "importer": "sprite-frame",
+      "uuid": "6ce1e59a-83e8-4d00-85bb-bb6b6379defa@0ee76",
+      "id": "0ee76",
+      "name": "Airplane_guangquan",
+      "displayName": "Airplane_guangquan",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 368,
+        "trimY": 260,
+        "width": 87,
+        "height": 87,
+        "rawWidth": 87,
+        "rawHeight": 87,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1251318a-af99-4a6e-ac5b-b551ab46cbf5@6c48a",
+        "atlasUuid": "6ce1e59a-83e8-4d00-85bb-bb6b6379defa"
+      }
+    },
+    "60e2d": {
+      "importer": "sprite-frame",
+      "uuid": "6ce1e59a-83e8-4d00-85bb-bb6b6379defa@60e2d",
+      "id": "60e2d",
+      "name": "Airplane_guangyung",
+      "displayName": "Airplane_guangyung",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 107,
+        "trimY": 260,
+        "width": 142,
+        "height": 142,
+        "rawWidth": 142,
+        "rawHeight": 142,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1251318a-af99-4a6e-ac5b-b551ab46cbf5@6c48a",
+        "atlasUuid": "6ce1e59a-83e8-4d00-85bb-bb6b6379defa"
+      }
+    },
+    "1fc3a": {
+      "importer": "sprite-frame",
+      "uuid": "6ce1e59a-83e8-4d00-85bb-bb6b6379defa@1fc3a",
+      "id": "1fc3a",
+      "name": "Airplane_lizidian",
+      "displayName": "Airplane_lizidian",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 256,
+        "height": 256,
+        "rawWidth": 256,
+        "rawHeight": 256,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1251318a-af99-4a6e-ac5b-b551ab46cbf5@6c48a",
+        "atlasUuid": "6ce1e59a-83e8-4d00-85bb-bb6b6379defa"
+      }
+    },
+    "cada2": {
+      "importer": "sprite-frame",
+      "uuid": "6ce1e59a-83e8-4d00-85bb-bb6b6379defa@cada2",
+      "id": "cada2",
+      "name": "Airplane_wings_Glow",
+      "displayName": "Airplane_wings_Glow",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 260,
+        "width": 103,
+        "height": 200,
+        "rawWidth": 103,
+        "rawHeight": 200,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "1251318a-af99-4a6e-ac5b-b551ab46cbf5@6c48a",
+        "atlasUuid": "6ce1e59a-83e8-4d00-85bb-bb6b6379defa"
+      }
+    }
+  },
+  "userData": {
+    "atlasTextureName": "Airplane_wings.png",
+    "format": 2,
+    "textureUuid": "1251318a-af99-4a6e-ac5b-b551ab46cbf5@6c48a"
+  }
+}

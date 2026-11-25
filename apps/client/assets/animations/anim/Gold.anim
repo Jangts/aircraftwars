@@ -1,0 +1,849 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "Gold",
+    "_objFlags": 0,
+    "_native": "",
+    "_duration": 0.25,
+    "sample": 60,
+    "speed": 1,
+    "wrapMode": 1,
+    "_events": [],
+    "_tracks": [
+      {
+        "__id__": 1
+      }
+    ]
+  },
+  {
+    "__type__": "cc.animation.VectorTrack",
+    "_binding": {
+      "__type__": "cc.animation.TrackBinding",
+      "path": {
+        "__type__": "cc.animation.TrackPath",
+        "_paths": [
+          "position"
+        ]
+      }
+    },
+    "_nComponents": 3,
+    "_channels": [
+      {
+        "__type__": "cc.animation.Channel",
+        "_curve": {
+          "__type__": "cc.RealCurve",
+          "_times": [
+            0.0,
+            0.016666666666666666,
+            0.03333333333333333,
+            0.05,
+            0.06666666666666667,
+            0.08333333333333333,
+            0.1,
+            0.11666666666666667,
+            0.13333333333333333,
+            0.15,
+            0.16666666666666666,
+            0.18333333333333332,
+            0.2,
+            0.21666666666666667,
+            0.23333333333333334,
+            0.25
+          ],
+          "_values": [
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0.0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 45.00444440191215,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 88.15443142763037,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 129.29056216311338,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 167.79243986518273,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 202.44258350983816,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 230.50986500829293,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 244.7558293564995,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 226.44058157925798,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 174.2866678750171,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 137.8247575106845,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 142.1658606071836,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 165.54151358474988,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 197.0936310317592,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 233.3054349840405,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 273,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            }
+          ],
+          "preExtrapolation": 1,
+          "postExtrapolation": 1
+        }
+      },
+      {
+        "__type__": "cc.animation.Channel",
+        "_curve": {
+          "__type__": "cc.RealCurve",
+          "_times": [
+            0.0,
+            0.016666666666666666,
+            0.03333333333333333,
+            0.05,
+            0.06666666666666667,
+            0.08333333333333333,
+            0.1,
+            0.11666666666666667,
+            0.13333333333333333,
+            0.15,
+            0.16666666666666666,
+            0.18333333333333332,
+            0.2,
+            0.21666666666666667,
+            0.23333333333333334,
+            0.25
+          ],
+          "_values": [
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0.0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 44.379662050905786,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 90.56667990934227,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 138.55405414030773,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 188.67404550083359,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 241.51594491054317,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 298.0814075662211,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 359.3563472030301,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 418.36122938991707,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 452.9903262024489,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 502.2059691688647,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 564.6676764077388,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 623.2905956823445,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 678.0297777456223,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 729.8238504023755,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 779,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            }
+          ],
+          "preExtrapolation": 1,
+          "postExtrapolation": 1
+        }
+      },
+      {
+        "__type__": "cc.animation.Channel",
+        "_curve": {
+          "__type__": "cc.RealCurve",
+          "_times": [
+            0.0,
+            0.016666666666666666,
+            0.03333333333333333,
+            0.05,
+            0.06666666666666667,
+            0.08333333333333333,
+            0.1,
+            0.11666666666666667,
+            0.13333333333333333,
+            0.15,
+            0.16666666666666666,
+            0.18333333333333332,
+            0.2,
+            0.21666666666666667,
+            0.23333333333333334,
+            0.25
+          ],
+          "_values": [
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            }
+          ],
+          "preExtrapolation": 1,
+          "postExtrapolation": 1
+        }
+      },
+      {
+        "__type__": "cc.animation.Channel",
+        "_curve": {
+          "__type__": "cc.RealCurve",
+          "_times": [
+            0.0,
+            0.016666666666666666,
+            0.03333333333333333,
+            0.05,
+            0.06666666666666667,
+            0.08333333333333333,
+            0.1,
+            0.11666666666666667,
+            0.13333333333333333,
+            0.15,
+            0.16666666666666666,
+            0.18333333333333332,
+            0.2,
+            0.21666666666666667,
+            0.23333333333333334,
+            0.25
+          ],
+          "_values": [
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            },
+            {
+              "__type__": "cc.RealKeyframeValue",
+              "value": 0,
+              "interpolationMode": 0,
+              "tangentWeightMode": 0,
+              "rightTangent": 0,
+              "leftTangent": 0,
+              "rightTangentWeight": 0,
+              "leftTangentWeight": 0,
+              "easingMethod": 0
+            }
+          ],
+          "preExtrapolation": 1,
+          "postExtrapolation": 1
+        }
+      }
+    ]
+  }
+]

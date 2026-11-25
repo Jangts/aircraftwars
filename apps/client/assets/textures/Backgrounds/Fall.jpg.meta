@@ -1,0 +1,69 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "cc78b528-a077-4e9a-a6ed-a31c7155a389",
+  "files": [
+    ".json",
+    ".jpg"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "cc78b528-a077-4e9a-a6ed-a31c7155a389@6c48a",
+      "displayName": "Fall",
+      "id": "6c48a",
+      "name": "texture",
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "imageUuidOrDatabaseUri": "cc78b528-a077-4e9a-a6ed-a31c7155a389"
+      }
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "cc78b528-a077-4e9a-a6ed-a31c7155a389@f9941",
+      "id": "f9941",
+      "displayName": "Fall",
+      "name": "spriteFrame",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 750,
+        "height": 3248,
+        "rawWidth": 750,
+        "rawHeight": 3248,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "imageUuidOrDatabaseUri": "cc78b528-a077-4e9a-a6ed-a31c7155a389@6c48a"
+      }
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "hasAlpha": true,
+    "redirect": "cc78b528-a077-4e9a-a6ed-a31c7155a389@f9941"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "__version__": "1.0.0",
+  "common": {
+    "buildPath": "project://build",
+    "platform": "web-mobile",
+    "name": "aircraftwars",
+    "startScene": "8a378961-53cb-4bde-9a32-345af5736198",
+    "scenes": [
+      {
+        "url": "db://assets/senses/Hall.scene",
+        "uuid": "8a378961-53cb-4bde-9a32-345af5736198"
+      },
+      {
+        "url": "db://assets/senses/Game.scene",
+        "uuid": "21c7faa4-9c37-49de-8473-b956566faacc"
+      }
+    ]
+  }
+}

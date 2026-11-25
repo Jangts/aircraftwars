@@ -1,0 +1,69 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "f3779477-7dbf-4751-902f-985973720152",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "f3779477-7dbf-4751-902f-985973720152@6c48a",
+      "displayName": "mikado_outline_shadow",
+      "id": "6c48a",
+      "name": "texture",
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "imageUuidOrDatabaseUri": "f3779477-7dbf-4751-902f-985973720152"
+      }
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "f3779477-7dbf-4751-902f-985973720152@f9941",
+      "id": "f9941",
+      "displayName": "mikado_outline_shadow",
+      "name": "spriteFrame",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -4.5,
+        "offsetY": 9,
+        "trimX": 3,
+        "trimY": 3,
+        "width": 497,
+        "height": 232,
+        "rawWidth": 512,
+        "rawHeight": 256,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "imageUuidOrDatabaseUri": "f3779477-7dbf-4751-902f-985973720152@6c48a"
+      }
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "hasAlpha": true,
+    "redirect": "f3779477-7dbf-4751-902f-985973720152@f9941"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "25ffaa71-0186-4053-81ff-311b98abe637",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "25ffaa71-0186-4053-81ff-311b98abe637@6c48a",
+      "displayName": "战力升级_0000s_0014_图层-53-拷贝-32",
+      "id": "6c48a",
+      "name": "texture",
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "imageUuidOrDatabaseUri": "25ffaa71-0186-4053-81ff-311b98abe637"
+      }
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "25ffaa71-0186-4053-81ff-311b98abe637@f9941",
+      "id": "f9941",
+      "displayName": "战力升级_0000s_0014_图层-53-拷贝-32",
+      "name": "spriteFrame",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 122,
+        "height": 45,
+        "rawWidth": 122,
+        "rawHeight": 45,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "imageUuidOrDatabaseUri": "25ffaa71-0186-4053-81ff-311b98abe637@6c48a"
+      }
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "hasAlpha": true,
+    "redirect": "25ffaa71-0186-4053-81ff-311b98abe637@f9941"
+  }
+}
