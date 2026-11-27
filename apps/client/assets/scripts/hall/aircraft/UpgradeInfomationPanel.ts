@@ -23,12 +23,8 @@ export default class UpgradeInfomationPanel extends cc.Component {
     this.bloodTypeLabel.string = $.msg.raw('c020', data.blood_level, blood);
     this.attackLabel.string = data.upgrade_attack_coin;
     this.bloodLabel.string = data.upgrade_blood_coin;
-    let playerAttack = attack;
-    let playerHP = blood;
     $.user.userAircraftLevel = data.aircraft_level;
-    $.sb.emit('user-aircraft-level-change');
-    $.state.playerAttack = playerAttack;
-    $.configs.aircrafts[$.user.userAircraftLevel].hp = $.state.hp = $.state.playerHP = playerHP;
+    $.user.aircraftStats = { attack, hp: blood };
     const aircraftDisplayer = cc.find('Canvas/AircraftDisplayer').getComponent(AircraftDisplayer);
     aircraftDisplayer.switchAircraft();
     // $.state.updateInitStatus();
@@ -51,7 +47,7 @@ export default class UpgradeInfomationPanel extends cc.Component {
       } else if (resp.code === 401) {
         $.user.logined = false;
         $.msg('c016');
-        $.ctx.hall.login();
+        return false;
       } else {
         $.msg('r' + resp.code);
         return false;

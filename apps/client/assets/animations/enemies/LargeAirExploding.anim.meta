@@ -1,11 +1,13 @@
 {
-  "ver": "2.0.3",
+  "ver": "2.0.4",
   "importer": "animation-clip",
   "imported": true,
   "uuid": "964f75e1-c872-460e-b96e-723d83d49884",
   "files": [
-    ".json"
+    ".bin"
   ],
   "subMetas": {},
-  "userData": {}
+  "userData": {
+    "name": "LargeAirExploding"
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "ver": "1.0.6",
+  "ver": "1.0.8",
   "importer": "sprite-atlas",
   "imported": true,
   "uuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad",
@@ -12,7 +12,7 @@
       "uuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad@7a004",
       "id": "7a004",
       "name": "Shield_0",
-      "displayName": "Shield_0",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -37,7 +37,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "72bde7d1-35d8-48bd-bf77-6d3c8f60a6b6@6c48a",
-        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad"
+        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "48c5f": {
@@ -45,7 +59,7 @@
       "uuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad@48c5f",
       "id": "48c5f",
       "name": "Shield_1",
-      "displayName": "Shield_1",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -70,7 +84,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "72bde7d1-35d8-48bd-bf77-6d3c8f60a6b6@6c48a",
-        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad"
+        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "4205c": {
@@ -78,7 +106,7 @@
       "uuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad@4205c",
       "id": "4205c",
       "name": "Shield_2",
-      "displayName": "Shield_2",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -103,7 +131,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "72bde7d1-35d8-48bd-bf77-6d3c8f60a6b6@6c48a",
-        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad"
+        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "3730c": {
@@ -111,7 +153,7 @@
       "uuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad@3730c",
       "id": "3730c",
       "name": "Shield_3",
-      "displayName": "Shield_3",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -136,7 +178,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "72bde7d1-35d8-48bd-bf77-6d3c8f60a6b6@6c48a",
-        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad"
+        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "4687a": {
@@ -144,7 +200,7 @@
       "uuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad@4687a",
       "id": "4687a",
       "name": "Shield_4",
-      "displayName": "Shield_4",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -169,7 +225,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "72bde7d1-35d8-48bd-bf77-6d3c8f60a6b6@6c48a",
-        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad"
+        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "eb5ed": {
@@ -177,7 +247,7 @@
       "uuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad@eb5ed",
       "id": "eb5ed",
       "name": "Shield_5",
-      "displayName": "Shield_5",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -202,7 +272,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "72bde7d1-35d8-48bd-bf77-6d3c8f60a6b6@6c48a",
-        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad"
+        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "55e1f": {
@@ -210,7 +294,7 @@
       "uuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad@55e1f",
       "id": "55e1f",
       "name": "Shield_6",
-      "displayName": "Shield_6",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -235,7 +319,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "72bde7d1-35d8-48bd-bf77-6d3c8f60a6b6@6c48a",
-        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad"
+        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "398c0": {
@@ -243,7 +341,7 @@
       "uuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad@398c0",
       "id": "398c0",
       "name": "Shield_7",
-      "displayName": "Shield_7",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -268,7 +366,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "72bde7d1-35d8-48bd-bf77-6d3c8f60a6b6@6c48a",
-        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad"
+        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "3ed61": {
@@ -276,7 +388,7 @@
       "uuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad@3ed61",
       "id": "3ed61",
       "name": "Shield_8",
-      "displayName": "Shield_8",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -301,7 +413,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "72bde7d1-35d8-48bd-bf77-6d3c8f60a6b6@6c48a",
-        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad"
+        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "6e6fa": {
@@ -309,7 +435,7 @@
       "uuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad@6e6fa",
       "id": "6e6fa",
       "name": "Shield_9",
-      "displayName": "Shield_9",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -334,13 +460,28 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "72bde7d1-35d8-48bd-bf77-6d3c8f60a6b6@6c48a",
-        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad"
+        "atlasUuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     }
   },
   "userData": {
     "atlasTextureName": "Shield.png",
     "format": 2,
-    "textureUuid": "72bde7d1-35d8-48bd-bf77-6d3c8f60a6b6@6c48a"
+    "textureUuid": "72bde7d1-35d8-48bd-bf77-6d3c8f60a6b6@6c48a",
+    "uuid": "7e0814fd-b5a7-4ad7-9243-41cf536d17ad"
   }
 }

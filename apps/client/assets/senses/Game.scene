@@ -1,7 +1,7 @@
 [
   {
     "__type__": "cc.SceneAsset",
-    "_name": "",
+    "_name": "Game",
     "_objFlags": 0,
     "_native": "",
     "scene": {
@@ -10,6 +10,7 @@
   },
   {
     "__type__": "cc.Scene",
+    "_name": "Game",
     "_objFlags": 0,
     "_parent": null,
     "_children": [
@@ -4556,7 +4557,7 @@
     "_id": "25OnPwwtdPIqP5q89iea7m"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 103
     },
@@ -4713,7 +4714,7 @@
     "_id": "5cTY2LORRIe7A3LE+f/chU"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 103
     },
@@ -5161,7 +5162,7 @@
     "_id": "63zoZx0LBOuq15xuQhvcj8"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 117
     },
@@ -5414,7 +5415,7 @@
     "_id": "5aHvO3X4hOG6EegWvJnK2O"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 117
     },
@@ -7158,7 +7159,7 @@
     "_id": "a0Gi/PX1xA97nGZw1dNkwl"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 150
     },
@@ -7168,7 +7169,7 @@
     "customEventData": ""
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 167
     },
@@ -7434,7 +7435,7 @@
     "_id": "95PNewVtxJ65yZIPstW8P+"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 150
     },
@@ -7444,7 +7445,7 @@
     "customEventData": ""
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 175
     },
@@ -8202,7 +8203,7 @@
     "_id": "55IF/DZVNI7Jb8KxxRoKly"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 185
     },
@@ -8212,7 +8213,7 @@
     "customEventData": ""
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 190
     },
@@ -8478,7 +8479,7 @@
     "_id": "81MWhvzmJHmJ64UbuzAtBn"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 185
     },
@@ -8488,7 +8489,7 @@
     "customEventData": ""
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 202
     },
@@ -8931,7 +8932,7 @@
     "_id": "95u5l66/9Ba6BasY4eyo6U"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 217
     },
@@ -9088,7 +9089,7 @@
     "_id": "1aEbfRIhVHQZLgbSecnNdt"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 217
     },
@@ -9245,7 +9246,7 @@
     "_id": "53M/S3TvFPULdYTSmrzG5P"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 217
     },

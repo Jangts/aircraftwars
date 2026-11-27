@@ -38,7 +38,7 @@ cp .env.example .env
 npm run check
 ```
 
-`check` 不需要 Creator，不生成可运行的游戏 Web 文件。安装编辑器后，可以在 Creator 中打开 `apps/client`，以 Hall 为入口构建 Web Mobile。
+`check` 不需要 Creator。安装编辑器后，可以在 Creator 中打开 `apps/client`，以 Hall 为入口构建 Web Mobile。命令行构建也会指定并检查 Hall 入口。
 
 也可通过 CLI 构建，下面的可执行路径仅为配置形状示例，须替换为本机实际路径：
 

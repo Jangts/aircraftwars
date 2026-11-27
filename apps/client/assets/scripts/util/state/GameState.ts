@@ -5,6 +5,7 @@ import AdditionsDisplayer from '../../game/resources/AdditionsDisplayer';
 import SafeAreaModel from '../SafeAreaModel';
 import User from './User';
 import Factor from './Factor';
+import { battleSession, soloAircraft } from '../../runtime/battle-session';
 
 enum bullets {
   Normal,
@@ -41,6 +42,17 @@ export default class GameState extends Model {
   hp: number = 500;
   hpIncreasement: number = 0;
   playerHP: number = 400;
+  aircraftBaseHP: number = soloAircraft.hp;
+
+  get aircraftLevel() {
+    return battleSession.mode === 'solo' ? soloAircraft.level : this.user.userAircraftLevel;
+  }
+
+  prepareBattle() {
+    const aircraft = battleSession.mode === 'solo' ? soloAircraft : this.user.aircraftStats;
+    this.playerAttack = aircraft.attack;
+    this.aircraftBaseHP = this.hp = this.playerHP = aircraft.hp;
+  }
   shieldState: boolean = false;
   panelStates: {
     pass: boolean;

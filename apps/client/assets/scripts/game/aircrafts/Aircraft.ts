@@ -101,7 +101,7 @@ export default class Aircraft extends cc.Component {
       $.state.playerHP = 0;
       $.ctx.formation.updateHP();
       const anim = this.getComponent(cc.Animation);
-      const animName = 'Exploding' + $.user.userAircraftLevel;
+      const animName = 'Exploding' + $.state.aircraftLevel;
       anim.play(animName);
       anim.on(cc.Animation.EventType.FINISHED, () => $.sb.exec('suspend'), $.sb);
     }
@@ -109,10 +109,10 @@ export default class Aircraft extends cc.Component {
 
   onCollide() {
     const anim = this.getComponent(cc.Animation);
-    const animName = 'OnCollide' + $.user.userAircraftLevel;
+    const animName = 'OnCollide' + $.state.aircraftLevel;
     anim.play(animName);
     anim.on(cc.Animation.EventType.FINISHED, () => {
-      const animName = 'Flying' + $.user.userAircraftLevel;
+      const animName = 'Flying' + $.state.aircraftLevel;
       anim.play(animName);
     });
   }

@@ -1,11 +1,13 @@
 {
-  "ver": "2.0.3",
+  "ver": "2.0.4",
   "importer": "animation-clip",
   "imported": true,
   "uuid": "6e20ec2d-ba26-4ab1-b033-3159932fa4f7",
   "files": [
-    ".json"
+    ".bin"
   ],
   "subMetas": {},
-  "userData": {}
+  "userData": {
+    "name": "MediumAirExploding"
+  }
 }

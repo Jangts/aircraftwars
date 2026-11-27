@@ -16,6 +16,7 @@ export default class User extends Model {
 
   // UID
   uid: number;
+  aircraftStats = { attack: 5, hp: 100 };
 
   // 用户金币
   coinAmount: coinAmount = {
@@ -92,11 +93,11 @@ export default class User extends Model {
   submitted: boolean = false;
   getAccessTokenTime: number = 0;
 
-  async login() {
+  async login(interactive = true) {
     if (this.submitted) return false;
     this.submitted = true;
     try {
-      const token = await gameSession.restoreOrStart();
+      const token = await gameSession.restoreOrStart(interactive);
       if (!token) return false;
       const resp: any = await $.http.post('/api/login', {});
       if (resp.code !== 200) {

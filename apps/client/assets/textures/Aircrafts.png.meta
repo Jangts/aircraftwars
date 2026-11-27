@@ -26,13 +26,17 @@
         "minfilter": "linear",
         "magfilter": "linear",
         "mipfilter": "none",
-        "imageUuidOrDatabaseUri": "71b3de6f-e1e9-46bb-9063-07cc456e7bb9"
+        "imageUuidOrDatabaseUri": "71b3de6f-e1e9-46bb-9063-07cc456e7bb9",
+        "anisotropy": 0,
+        "isUuid": true,
+        "visible": false
       }
     }
   },
   "userData": {
     "type": "texture",
     "hasAlpha": true,
-    "redirect": "71b3de6f-e1e9-46bb-9063-07cc456e7bb9@6c48a"
+    "redirect": "71b3de6f-e1e9-46bb-9063-07cc456e7bb9@6c48a",
+    "fixAlphaTransparencyArtifacts": false
   }
 }

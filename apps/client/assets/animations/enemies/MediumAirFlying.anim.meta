@@ -1,11 +1,13 @@
 {
-  "ver": "2.0.3",
+  "ver": "2.0.4",
   "importer": "animation-clip",
   "imported": true,
   "uuid": "3e1271e2-712c-456d-ac60-c4a437ea699b",
   "files": [
-    ".json"
+    ".bin"
   ],
   "subMetas": {},
-  "userData": {}
+  "userData": {
+    "name": "MediumAirFlying"
+  }
 }

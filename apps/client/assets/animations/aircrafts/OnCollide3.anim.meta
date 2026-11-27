@@ -1,11 +1,13 @@
 {
-  "ver": "2.0.3",
+  "ver": "2.0.4",
   "importer": "animation-clip",
   "imported": true,
   "uuid": "3e8d7f7d-15a9-4229-a7ab-f250ddb2a159",
   "files": [
-    ".json"
+    ".bin"
   ],
   "subMetas": {},
-  "userData": {}
+  "userData": {
+    "name": "OnCollide3"
+  }
 }

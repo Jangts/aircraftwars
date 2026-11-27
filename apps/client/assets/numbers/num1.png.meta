@@ -26,7 +26,10 @@
         "minfilter": "linear",
         "magfilter": "linear",
         "mipfilter": "none",
-        "imageUuidOrDatabaseUri": "67030ea6-31d8-4205-ab82-b9c5eadbc127"
+        "imageUuidOrDatabaseUri": "67030ea6-31d8-4205-ab82-b9c5eadbc127",
+        "isUuid": true,
+        "visible": false,
+        "anisotropy": 0
       }
     },
     "f9941": {
@@ -57,13 +60,75 @@
         "borderBottom": 0,
         "borderLeft": 0,
         "borderRight": 0,
-        "imageUuidOrDatabaseUri": "67030ea6-31d8-4205-ab82-b9c5eadbc127@6c48a"
+        "imageUuidOrDatabaseUri": "67030ea6-31d8-4205-ab82-b9c5eadbc127@6c48a",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -220,
+            -35.5,
+            0,
+            220,
+            -35.5,
+            0,
+            -220,
+            35.5,
+            0,
+            220,
+            35.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            0,
+            71,
+            440,
+            71,
+            0,
+            0,
+            440,
+            0
+          ],
+          "nuv": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "minPos": [
+            -220,
+            -35.5,
+            0
+          ],
+          "maxPos": [
+            220,
+            35.5,
+            0
+          ]
+        },
+        "isUuid": true,
+        "atlasUuid": ""
       }
     }
   },
   "userData": {
     "type": "sprite-frame",
     "hasAlpha": true,
-    "redirect": "67030ea6-31d8-4205-ab82-b9c5eadbc127@f9941"
+    "redirect": "67030ea6-31d8-4205-ab82-b9c5eadbc127@6c48a",
+    "fixAlphaTransparencyArtifacts": false
   }
 }

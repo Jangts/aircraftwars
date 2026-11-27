@@ -2,6 +2,7 @@ import { battleSession } from '../../runtime/battle-session';
 import * as cc from 'cc';
 import * as $ from '../../util/global';
 import MyButton from '../../common/MyButton';
+import { textLabel } from '../../runtime/ui';
 // import GoldenGameCurrencyArea from './GoldenGameCurrencyArea';
 
 const { ccclass, property } = cc._decorator;
@@ -25,22 +26,35 @@ export default class PassInterface extends cc.Component {
 
   submitted: boolean = false;
 
+  private soloContinueLabel: cc.Label;
+
   onEnable() {
     $.helper.audioManager.play('Achieve');
     $.ctx.formation.removeDragListener();
     $.ctx.formation.hpBar.parent.active = false;
 
-    this.receiveDoubleButton.clickable = true;
     this.receiveButton.clickable = true;
+    this.submitted = false;
+
+    const online = battleSession.mode === 'online';
+    this.goldAwardAmountLabel.node.parent.active = online;
+    this.tokenAwardAmountLabel.node.parent.active = online;
+    this.receiveDoubleButton.node.active = online;
+    this.receiveButton.node.getChildByName('LabelSprite').active = online;
+    this.soloContinueLabel ??= textLabel(this.receiveButton.node, 'ContinueLabel', '继续', 0);
+    this.soloContinueLabel.node.active = !online;
+    if (!online) return;
+
+    this.receiveDoubleButton.clickable = true;
     // console.log($.ctx.tops.goldenCurrencyArea, $.ctx.tops.goldenCurrencyArea.goldNum);
     this.goldAwardAmountLabel.string = '+ ' + $.ctx.tops.goldenCurrencyArea.goldNum.toString();
     this.tokenAwardAmountLabel.string = '+ ' + $.ctx.tops.goldenCurrencyArea.coinNum.toString();
-    this.submitted = false;
 
     $.helper.setOnShareCallback(this.onShared, this);
   }
 
   async onGetMoreButtonClick() {
+    if (battleSession.mode !== 'online') return;
     if (await $.helper.share()) {
       console.log('通过分享双倍回调');
       $.helper.resetOnShareCallback();
@@ -49,6 +63,7 @@ export default class PassInterface extends cc.Component {
   }
 
   async onShared() {
+    if (battleSession.mode !== 'online') return;
     console.log('通过分享提交');
     if (await this.saveAccountInfo(true)) {
       $.ctx.tops.goldenCurrencyArea.reset(Math.floor(12 * Math.random()));
@@ -57,6 +72,13 @@ export default class PassInterface extends cc.Component {
   }
 
   async onReceiveButtonClick() {
+    if (this.submitted) return;
+    if (battleSession.mode === 'solo') {
+      this.submitted = true;
+      $.helper.audioManager.play('ButtonClick');
+      $.sb.exec('continue');
+      return;
+    }
     if (await this.saveAccountInfo()) {
       $.ctx.tops.goldenCurrencyArea.reset(Math.floor(8 * Math.random()));
       $.sb.exec('continue');

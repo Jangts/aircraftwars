@@ -1,5 +1,5 @@
 {
-  "ver": "1.0.0",
+  "ver": "1.0.1",
   "importer": "label-atlas",
   "imported": true,
   "uuid": "a92eb7e4-2958-4754-a5fe-585b7929f092",
@@ -12,6 +12,124 @@
     "itemHeight": 71,
     "startChar": "0",
     "fontSize": 62.48,
-    "spriteFrameUuid": "67030ea6-31d8-4205-ab82-b9c5eadbc127@f9941"
+    "spriteFrameUuid": "67030ea6-31d8-4205-ab82-b9c5eadbc127@f9941",
+    "_fntConfig": {
+      "commonHeight": 71,
+      "fontSize": 62,
+      "atlasName": "num1",
+      "fontDefDictionary": {
+        "48": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 44,
+            "height": 71
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 44
+        },
+        "49": {
+          "rect": {
+            "x": 44,
+            "y": 0,
+            "width": 44,
+            "height": 71
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 44
+        },
+        "50": {
+          "rect": {
+            "x": 88,
+            "y": 0,
+            "width": 44,
+            "height": 71
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 44
+        },
+        "51": {
+          "rect": {
+            "x": 132,
+            "y": 0,
+            "width": 44,
+            "height": 71
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 44
+        },
+        "52": {
+          "rect": {
+            "x": 176,
+            "y": 0,
+            "width": 44,
+            "height": 71
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 44
+        },
+        "53": {
+          "rect": {
+            "x": 220,
+            "y": 0,
+            "width": 44,
+            "height": 71
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 44
+        },
+        "54": {
+          "rect": {
+            "x": 264,
+            "y": 0,
+            "width": 44,
+            "height": 71
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 44
+        },
+        "55": {
+          "rect": {
+            "x": 308,
+            "y": 0,
+            "width": 44,
+            "height": 71
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 44
+        },
+        "56": {
+          "rect": {
+            "x": 352,
+            "y": 0,
+            "width": 44,
+            "height": 71
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 44
+        },
+        "57": {
+          "rect": {
+            "x": 396,
+            "y": 0,
+            "width": 44,
+            "height": 71
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 44
+        }
+      },
+      "kerningDict": {}
+    }
   }
 }

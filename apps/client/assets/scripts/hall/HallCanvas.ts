@@ -1,5 +1,12 @@
-import { opacity } from '../runtime/ui';
+import { textLabel, ui } from '../runtime/ui';
 import * as cc from 'cc';
+import {
+  battleSession,
+  soloAircraft,
+  soloScores,
+  type BattleMode,
+} from '../runtime/battle-session';
+import { gameSession } from '../runtime/oauth';
 import * as $ from '../util/global';
 import Senses from '../baseclasses/Senses';
 import AircraftDisplayer from './aircraft/AircraftDisplayer';
@@ -32,65 +39,98 @@ export default class HallCanvas extends Senses {
   @property(AircraftDisplayer)
   aircraftDisplayer: AircraftDisplayer = null;
 
+  private onlineReady = false;
+  private loadingAccount = false;
+  private enteringBattle = false;
+  private modeLabel: cc.Label;
+  private secondaryLabel: cc.Label;
+  private secondaryButton: cc.Button;
+
   onLoad() {
-    console.log('HallCanvas');
     $.ctx.hall = this;
     $.state.safeArea.resize(this.node);
 
     $.helper.initSceneCrossedNode(this);
-
-    this.login();
   }
 
-  async login() {
+  start() {
+    const start = this.bottomButtons.getChildByName('StartGameButton');
+    const bottom = start.position.y - ui(start).height / 2;
+    this.modeLabel = textLabel(this.bottomButtons, 'BattleMode', '', bottom - 33);
+
+    const action = new cc.Node('BattleModeAction');
+    action.layer = this.bottomButtons.layer;
+    this.bottomButtons.addChild(action);
+    action.setPosition(0, bottom - 100);
+    ui(action).setContentSize(300, 54);
+    const background = action.addComponent(cc.Graphics);
+    background.fillColor = new cc.Color(18, 47, 72, 225);
+    background.roundRect(-150, -27, 300, 54, 13);
+    background.fill();
+    this.secondaryLabel = textLabel(action, 'ActionLabel', '', 0);
+    this.secondaryButton = action.addComponent(cc.Button);
+    this.secondaryButton.target = action;
+    this.secondaryButton.transition = cc.Button.Transition.SCALE;
+    action.on(cc.Button.EventType.CLICK, this.onModeActionClick, this);
+
+    cc.director.preloadScene('Game');
+    void this.login();
+  }
+
+  async login(interactive = false) {
+    if (this.loadingAccount || this.enteringBattle) return;
     this.closePanels();
 
-    if ($.user.logined) {
-      this.getAircraftInfo();
-      $.user.updateBanlance();
-    } else {
-      opacity(this.showSignInPanelButton).opacity = 128;
-      opacity(this.bottomButtons).opacity = 128;
+    this.onlineReady = false;
+    if (!$.user.logined && !interactive && !gameSession.canRestore) {
+      this.showMode();
+      return;
+    }
 
-      // 预先加载场景
-      cc.director.preloadScene('Game');
-
-      // 登录
-      this.aircraftDisplayer.onUserLogining();
-      if (await $.user.login()) {
-        this.getAircraftInfo(true);
-      } else {
-        this.aircraftDisplayer.onUserLoginFailed();
+    const wasLoggedIn = $.user.logined;
+    this.loadingAccount = true;
+    this.showMode();
+    this.aircraftDisplayer.onUserLogining();
+    try {
+      if (wasLoggedIn || (await $.user.login(interactive))) {
+        this.onlineReady = !!(await this.upgradeInfomationPanel.getAircraftInfo());
+        if (this.onlineReady) {
+          if (wasLoggedIn) void $.user.updateBanlance();
+          else $.msg('c010');
+        }
       }
+    } finally {
+      this.loadingAccount = false;
+      if (this.isValid) this.showMode();
     }
   }
 
-  async getAircraftInfo(notice: boolean = false) {
-    this.upgradeInfomationPanel.node.active = true;
-    this.aircraftDisplayer.onFetchingAirInfo();
-    if (await this.upgradeInfomationPanel.getAircraftInfo()) {
-      this.disableButtons(true);
-      opacity(this.showSignInPanelButton).opacity = 255;
-      opacity(this.bottomButtons).opacity = 255;
-      notice && $.msg('c010');
-      this.aircraftDisplayer.onUserLoginSucceed();
-    } else {
-      this.disableButtons(false);
-      this.upgradeInfomationPanel.node.active = false;
-      opacity(this.showSignInPanelButton).opacity = 128;
-      opacity(this.bottomButtons).opacity = 128;
-      this.aircraftDisplayer.onFetchAircraftInfoFailed();
-    }
+  private get canPlayOnline() {
+    return this.onlineReady && $.user.logined;
   }
 
-  disableButtons(type: boolean) {
+  private showMode() {
+    const online = this.canPlayOnline;
+    this.showSignInPanelButton.active = online;
+    this.bottomButtons.getComponent(cc.Sprite).enabled = online;
+    this.bottomButtons.getChildByName('UpgradeAirplaneButton').active = online;
+    this.bottomButtons.getChildByName('ShowRankButton').active = online;
+    $.ctx.tops.showCurrencies(online);
     this.bottomButtons.getChildByName('StartGameButton').getComponent(cc.Button).interactable =
-      type;
-    this.bottomButtons
-      .getChildByName('UpgradeAirplaneButton')
-      .getComponent(cc.Button).interactable = type;
-    this.bottomButtons.getChildByName('ShowRankButton').getComponent(cc.Button).interactable = type;
-    this.showSignInPanelButton.getComponent(cc.Button).interactable = type;
+      !this.loadingAccount;
+    this.secondaryButton.interactable = !this.loadingAccount;
+    this.modeLabel.string = online ? '在线模式' : `单机模式 · 本机最高分 ${soloScores.read().best}`;
+    this.secondaryLabel.string = online ? '开始单机游戏' : '登录并解锁在线模式';
+
+    if (!this.loadingAccount) {
+      this.aircraftDisplayer.onUserLoginSucceed();
+      this.aircraftDisplayer.switchAircraft(online ? $.user.userAircraftLevel : soloAircraft.level);
+    }
+  }
+
+  private onModeActionClick() {
+    if (this.canPlayOnline) this.enterBattle('solo');
+    else void this.login(true);
   }
 
   closePanels() {
@@ -105,7 +145,7 @@ export default class HallCanvas extends Senses {
 
   onShowSignButtonClick() {
     // console.log('onShowSignButtonClick');
-    if ($.user.logined && !$.state.panelStates.sign) {
+    if (this.canPlayOnline && !$.state.panelStates.sign) {
       $.helper.audioManager.play('ButtonClick');
       this.closePanels();
       $.state.panelStates.sign = true;
@@ -115,7 +155,7 @@ export default class HallCanvas extends Senses {
 
   onShowRankButtonClick() {
     // console.log('onShowRankButtonClick');
-    if ($.user.logined && !$.state.panelStates.rank) {
+    if (this.canPlayOnline && !$.state.panelStates.rank) {
       $.helper.audioManager.play('ButtonClick');
       this.closePanels();
       $.state.panelStates.rank = true;
@@ -124,14 +164,17 @@ export default class HallCanvas extends Senses {
   }
 
   onStartGameButtonClick() {
-    // console.log('onStartGameButtonClick');
-    if ($.user.logined) {
-      $.helper.audioManager.play('ButtonClick');
-      this.closePanels();
-      // 转场
-      $.helper.recoverCrossSceneNode();
-      cc.director.loadScene('Game');
-    }
+    this.enterBattle(this.canPlayOnline ? 'online' : 'solo');
+  }
+
+  private enterBattle(mode: BattleMode) {
+    if (this.loadingAccount || this.enteringBattle) return;
+    this.enteringBattle = true;
+    battleSession.select(mode);
+    $.helper.audioManager.play('ButtonClick');
+    this.closePanels();
+    $.helper.recoverCrossSceneNode();
+    cc.director.loadScene('Game');
   }
 
   onClosePanelButtonClick(event, data) {
@@ -140,7 +183,7 @@ export default class HallCanvas extends Senses {
   }
 
   async onUpgradeAirplaneButtonClick() {
-    if ($.user.logined) {
+    if (this.canPlayOnline) {
       $.helper.audioManager.play('ButtonClick');
       if ($.state.panelStates.upgrade) {
         $.state.panelStates.upgrade = false;

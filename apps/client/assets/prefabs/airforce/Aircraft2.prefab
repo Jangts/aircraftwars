@@ -1,7 +1,7 @@
 [
   {
     "__type__": "cc.Prefab",
-    "_name": "",
+    "_name": "Aircraft2",
     "_objFlags": 0,
     "_native": "",
     "data": {
@@ -9,11 +9,12 @@
     },
     "optimizationPolicy": 0,
     "asyncLoadAssets": false,
-    "readonly": false
+    "readonly": false,
+    "persistent": false
   },
   {
     "__type__": "cc.Node",
-    "_name": "Aircraft1",
+    "_name": "Aircraft2",
     "_objFlags": 0,
     "_parent": null,
     "_children": [],

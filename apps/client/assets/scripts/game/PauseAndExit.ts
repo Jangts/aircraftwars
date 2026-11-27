@@ -31,7 +31,7 @@ export default class PauseAndExit extends cc.Component {
     this.pauseButton.node.active = true;
     this.playButton.node.active = false;
 
-    this.exitButton.node.y = this.exitY[this.state];
+    this.moveExitButton(this.exitY[this.state]);
   }
 
   onPauseButtonClick() {
@@ -46,7 +46,7 @@ export default class PauseAndExit extends cc.Component {
 
   onPass() {
     this.onPause();
-    this.exitButton.node.y = this.exitY[this.state];
+    this.moveExitButton(this.exitY[this.state]);
   }
 
   onPlayButtonClick() {
@@ -73,12 +73,16 @@ export default class PauseAndExit extends cc.Component {
     $.sb.exec('exit');
   }
 
-  update(dt) {
-    // console.log(dt);
-    if (this.exitButton.node.y > this.exitY[this.state]) {
-      this.exitButton.node.y -= 12;
-    } else if (this.exitButton.node.y < this.exitY[this.state]) {
-      this.exitButton.node.y += 12;
+  private moveExitButton(y: number) {
+    const node = this.exitButton.node;
+    node.setPosition(node.position.x, y, node.position.z);
+  }
+
+  update() {
+    const y = this.exitButton.node.position.y;
+    const target = this.exitY[this.state];
+    if (y !== target) {
+      this.moveExitButton(y + Math.sign(target - y) * Math.min(12, Math.abs(target - y)));
     } else {
       if (this.state) {
         cc.director.pause();

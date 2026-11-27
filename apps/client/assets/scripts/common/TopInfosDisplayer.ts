@@ -76,6 +76,11 @@ export default class TopInfosDisplayer extends cc.Component {
     return $.state.score;
   }
 
+  showCurrencies(visible: boolean) {
+    this.goldenCurrencyAmountLabel.node.parent.active = visible;
+    this.tokenCurrencyAmountLabel.node.parent.active = visible;
+  }
+
   onModeSwitch() {
     const nodes = [...this.scoreDisplayer.children];
     if ($.state.mode === 'pass') {

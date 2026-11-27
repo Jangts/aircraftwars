@@ -48,10 +48,8 @@ export default class AircraftDisplayer extends cc.Component {
     this.loggingLabel.string = 'Fetch Aircraft Information Failed';
   }
 
-  switchAircraft() {
-    // console.log($.user.userAircraftLevel);
+  switchAircraft(level = $.user.userAircraftLevel) {
     this.currentAircraft.node.active = true;
-    this.animation.play('Flying' + $.user.userAircraftLevel);
-    // console.log('Flying' + $.user.userAircraftLevel);
+    this.animation.play('Flying' + level);
   }
 }

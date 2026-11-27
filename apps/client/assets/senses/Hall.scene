@@ -1,7 +1,7 @@
 [
   {
     "__type__": "cc.SceneAsset",
-    "_name": "",
+    "_name": "Hall",
     "_objFlags": 0,
     "_native": "",
     "scene": {
@@ -10,6 +10,7 @@
   },
   {
     "__type__": "cc.Scene",
+    "_name": "Hall",
     "_objFlags": 0,
     "_parent": null,
     "_children": [
@@ -1003,7 +1004,7 @@
     "_id": "30xdfvfVNMKIJriUAY2PQa"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 19
     },
@@ -1160,7 +1161,7 @@
     "_id": "30+mQfchVHCKTgsTil2wn2"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 19
     },
@@ -1317,7 +1318,7 @@
     "_id": "61H2GS921Iz6sdXlgtqR5n"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 2
     },
@@ -1586,7 +1587,7 @@
     "_id": "caEvSQ0U5HfrTA7p/ahyl8"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 2
     },
@@ -1743,7 +1744,7 @@
     "_id": "e202/L+R5Np5GNdsTI1tkh"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 2
     },
@@ -2109,7 +2110,7 @@
     "_id": "6bOjPEmxhG+LoJ+WHjmfH2"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 43
     },
@@ -2544,7 +2545,7 @@
     "_id": "ecdNxkIgBFLbYnnvVWn1JG"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 43
     },
@@ -2893,7 +2894,7 @@
     "_id": "3fiqOMueJEu7KsNKwsUMwM"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 2
     },
@@ -4680,7 +4681,7 @@
     "_id": "12+3UgUjJKUbdqbLdhdErj"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 2
     },
@@ -5499,7 +5500,7 @@
     "_id": "d4jpSXbh9EEZpoMqBWJi0O"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 121
     },
@@ -5949,7 +5950,7 @@
     "_id": "36bOC1kxRHrZLBy+KvxT7q"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 132
     },
@@ -6399,7 +6400,7 @@
     "_id": "80+oaPKz1EcrhMssFVQL2S"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 143
     },
@@ -6849,7 +6850,7 @@
     "_id": "acy1lyn5dJfLljPhX1vd0c"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 154
     },
@@ -7299,7 +7300,7 @@
     "_id": "9cxdmLlz9BOptVMn50f+cf"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 165
     },
@@ -7749,7 +7750,7 @@
     "_id": "64dXBsTuZLwbceLZisQkV3"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 176
     },
@@ -8199,7 +8200,7 @@
     "_id": "beV7vn1jBELq8dcHHzpvp1"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 187
     },
@@ -8455,7 +8456,7 @@
     "_id": "c62yEGpe9JTZVLkDMVmKV5"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 118
     },
@@ -8465,7 +8466,7 @@
     "customEventData": ""
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 198
     },
@@ -8632,7 +8633,7 @@
     "_id": "1fjfLZ6wRGw6MXCOjc9Q/E"
   },
   {
-    "__type__": "cc.EventHandler",
+    "__type__": "cc.ClickEvent",
     "target": {
       "__id__": 2
     },

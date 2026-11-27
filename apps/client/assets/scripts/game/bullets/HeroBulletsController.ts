@@ -42,7 +42,7 @@ export default class HeroBulletsController extends BulletsController {
 
   // 发射子弹，定时器
   startAction() {
-    this.schedule(this.startShoot, $.configs.aircrafts[$.user.userAircraftLevel].bulletRate);
+    this.schedule(this.startShoot, $.configs.aircrafts[$.state.aircraftLevel].bulletRate);
   }
 
   pauseAction() {
@@ -55,7 +55,7 @@ export default class HeroBulletsController extends BulletsController {
     // }
     $.helper.audioManager.play('BulletShoot');
 
-    const aircraftConfig = $.configs.aircrafts[$.user.userAircraftLevel];
+    const aircraftConfig = $.configs.aircrafts[$.state.aircraftLevel];
     let type: string, positions: number[];
     if ($.state.heroBulletStatus.code === 2) {
       // this.pauseAction();

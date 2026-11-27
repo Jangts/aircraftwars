@@ -1,5 +1,5 @@
 {
-  "ver": "1.0.6",
+  "ver": "1.0.8",
   "importer": "sprite-atlas",
   "imported": true,
   "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
@@ -7,210 +7,12 @@
     ".json"
   ],
   "subMetas": {
-    "c4e8c": {
-      "importer": "sprite-frame",
-      "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@c4e8c",
-      "id": "c4e8c",
-      "name": "按钮_0001s_0000_图层-502-拷贝-5",
-      "displayName": "按钮_0001s_0000_图层-502-拷贝-5",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 1,
-        "trimY": 1,
-        "width": 156,
-        "height": 532,
-        "rawWidth": 156,
-        "rawHeight": 532,
-        "borderTop": 230,
-        "borderBottom": 160,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
-        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
-      }
-    },
-    "80b73": {
-      "importer": "sprite-frame",
-      "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@80b73",
-      "id": "80b73",
-      "name": "按钮_0002s_0011_图层-501-拷贝-6",
-      "displayName": "按钮_0002s_0011_图层-501-拷贝-6",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 159,
-        "trimY": 149,
-        "width": 53,
-        "height": 129,
-        "rawWidth": 53,
-        "rawHeight": 129,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
-        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
-      }
-    },
-    "9eedc": {
-      "importer": "sprite-frame",
-      "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@9eedc",
-      "id": "9eedc",
-      "name": "按钮_0003s_0011_图层-501",
-      "displayName": "按钮_0003s_0011_图层-501",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 159,
-        "trimY": 280,
-        "width": 53,
-        "height": 129,
-        "rawWidth": 53,
-        "rawHeight": 129,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
-        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
-      }
-    },
-    "b9dd2": {
-      "importer": "sprite-frame",
-      "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@b9dd2",
-      "id": "b9dd2",
-      "name": "敌机_0000s_0000s_0000_小炮蓄力",
-      "displayName": "敌机_0000s_0000s_0000_小炮蓄力",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": true,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 1,
-        "trimY": 535,
-        "width": 322,
-        "height": 107,
-        "rawWidth": 322,
-        "rawHeight": 107,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
-        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
-      }
-    },
-    "30ee0": {
-      "importer": "sprite-frame",
-      "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@30ee0",
-      "id": "30ee0",
-      "name": "敌机_0000s_0000s_0002_小炮-拷贝",
-      "displayName": "敌机_0000s_0000s_0002_小炮-拷贝",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 159,
-        "trimY": 1,
-        "width": 49,
-        "height": 146,
-        "rawWidth": 49,
-        "rawHeight": 146,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
-        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
-      }
-    },
-    "2d60f": {
-      "importer": "sprite-frame",
-      "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@2d60f",
-      "id": "2d60f",
-      "name": "敌机_0000s_0000s_0003_小炮",
-      "displayName": "敌机_0000s_0000s_0003_小炮",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 159,
-        "trimY": 1,
-        "width": 49,
-        "height": 146,
-        "rawWidth": 49,
-        "rawHeight": 146,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
-        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
-      }
-    },
     "89684": {
       "importer": "sprite-frame",
       "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@89684",
       "id": "89684",
       "name": "敌机_0000s_0000s_0004_大炮",
-      "displayName": "敌机_0000s_0000s_0004_大炮",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -235,7 +37,303 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
-        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
+        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "c4e8c": {
+      "importer": "sprite-frame",
+      "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@c4e8c",
+      "id": "c4e8c",
+      "name": "按钮_0001s_0000_图层-502-拷贝-5",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 1,
+        "width": 156,
+        "height": 532,
+        "rawWidth": 156,
+        "rawHeight": 532,
+        "borderTop": 230,
+        "borderBottom": 160,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
+        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "80b73": {
+      "importer": "sprite-frame",
+      "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@80b73",
+      "id": "80b73",
+      "name": "按钮_0002s_0011_图层-501-拷贝-6",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 159,
+        "trimY": 149,
+        "width": 53,
+        "height": 129,
+        "rawWidth": 53,
+        "rawHeight": 129,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
+        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "9eedc": {
+      "importer": "sprite-frame",
+      "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@9eedc",
+      "id": "9eedc",
+      "name": "按钮_0003s_0011_图层-501",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 159,
+        "trimY": 280,
+        "width": 53,
+        "height": 129,
+        "rawWidth": 53,
+        "rawHeight": 129,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
+        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "b9dd2": {
+      "importer": "sprite-frame",
+      "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@b9dd2",
+      "id": "b9dd2",
+      "name": "敌机_0000s_0000s_0000_小炮蓄力",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 535,
+        "width": 322,
+        "height": 107,
+        "rawWidth": 322,
+        "rawHeight": 107,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
+        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "30ee0": {
+      "importer": "sprite-frame",
+      "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@30ee0",
+      "id": "30ee0",
+      "name": "敌机_0000s_0000s_0002_小炮-拷贝",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 159,
+        "trimY": 1,
+        "width": 49,
+        "height": 146,
+        "rawWidth": 49,
+        "rawHeight": 146,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
+        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "2d60f": {
+      "importer": "sprite-frame",
+      "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@2d60f",
+      "id": "2d60f",
+      "name": "敌机_0000s_0000s_0003_小炮",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 159,
+        "trimY": 1,
+        "width": 49,
+        "height": 146,
+        "rawWidth": 49,
+        "rawHeight": 146,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
+        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "dd2f7": {
@@ -243,7 +341,7 @@
       "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@dd2f7",
       "id": "dd2f7",
       "name": "敌机_0000s_0000s_0005_大炮蓄力",
-      "displayName": "敌机_0000s_0000s_0005_大炮蓄力",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -268,7 +366,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
-        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
+        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "0eba8": {
@@ -276,7 +388,7 @@
       "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@0eba8",
       "id": "0eba8",
       "name": "敌机_0000s_0001s_0000_小子弹",
-      "displayName": "敌机_0000s_0001s_0000_小子弹",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -301,7 +413,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
-        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
+        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "f85ec": {
@@ -309,7 +435,7 @@
       "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@f85ec",
       "id": "f85ec",
       "name": "敌机_0000s_0001s_0001_小飞机蓄力",
-      "displayName": "敌机_0000s_0001s_0001_小飞机蓄力",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -334,7 +460,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
-        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
+        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "3c2a9": {
@@ -342,7 +482,7 @@
       "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@3c2a9",
       "id": "3c2a9",
       "name": "敌机_0000s_0002s_0000_绿子弹-拷贝",
-      "displayName": "敌机_0000s_0002s_0000_绿子弹-拷贝",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -367,7 +507,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
-        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
+        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "d01fe": {
@@ -375,7 +529,7 @@
       "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@d01fe",
       "id": "d01fe",
       "name": "敌机_0000s_0002s_0001_绿子弹",
-      "displayName": "敌机_0000s_0002s_0001_绿子弹",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -400,7 +554,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
-        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
+        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "1017b": {
@@ -408,7 +576,7 @@
       "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e@1017b",
       "id": "1017b",
       "name": "敌机_0000s_0002s_0002_蓄力光",
-      "displayName": "敌机_0000s_0002s_0002_蓄力光",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -433,13 +601,28 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
-        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
+        "atlasUuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     }
   },
   "userData": {
     "atlasTextureName": "子弹.png",
     "format": 3,
-    "textureUuid": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a"
+    "textureUuid": "b878ae94-b9eb-4bd4-85e1-8212aae18e36@6c48a",
+    "uuid": "f3a93d25-966f-4315-b0b5-7b5b725bb71e"
   }
 }

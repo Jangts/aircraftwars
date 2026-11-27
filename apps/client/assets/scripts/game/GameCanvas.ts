@@ -25,6 +25,9 @@ export default class GameCanvas extends Senses {
   async onEnable() {
     try {
       await battleSession.start();
+      if (!this.isValid) return;
+      $.state.prepareBattle();
+      $.ctx.tops.showCurrencies(battleSession.mode === 'online');
       $.sb.exec('start');
     } catch (error) {
       console.error('battle_start_failed', error);

@@ -4,13 +4,21 @@ const tokenKey = 'aircraftwars.access-token',
   issuerKey = 'aircraftwars.oauth-issuer';
 export const gameSession = {
   get token() {
-    return sessionStorage.getItem(tokenKey) || '';
+    try {
+      return sessionStorage.getItem(tokenKey) || '';
+    } catch {
+      return '';
+    }
   },
   save(token: string) {
     if (token) sessionStorage.setItem(tokenKey, token);
     else sessionStorage.removeItem(tokenKey);
   },
-  async restoreOrStart() {
+  get canRestore() {
+    const params = new URLSearchParams(location.search);
+    return !!this.token || params.has('code') || params.has('error');
+  },
+  async restoreOrStart(interactive = true) {
     const params = new URLSearchParams(location.search),
       code = params.get('code');
     if (params.has('error')) {
@@ -40,6 +48,7 @@ export const gameSession = {
       this.save(result.accessToken);
     }
     if (this.token) return this.token;
+    if (!interactive) return '';
     const r = await fetch('/auth/start', {
       method: 'POST',
       credentials: 'omit',

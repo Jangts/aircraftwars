@@ -1,5 +1,5 @@
 {
-  "ver": "1.0.6",
+  "ver": "1.0.8",
   "importer": "sprite-atlas",
   "imported": true,
   "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
@@ -7,540 +7,12 @@
     ".json"
   ],
   "subMetas": {
-    "9e5d2": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@9e5d2",
-      "id": "9e5d2",
-      "name": "logo",
-      "displayName": "logo",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 163,
-        "trimY": 184,
-        "width": 570,
-        "height": 321,
-        "rawWidth": 570,
-        "rawHeight": 321,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "4072b": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@4072b",
-      "id": "4072b",
-      "name": "下部按钮1_0000s_0000_战机升级",
-      "displayName": "下部按钮1_0000s_0000_战机升级",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": true,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 80,
-        "trimY": 1185,
-        "width": 178,
-        "height": 47,
-        "rawWidth": 178,
-        "rawHeight": 47,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "2170b": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@2170b",
-      "id": "2170b",
-      "name": "下部按钮1_0000s_0001_排行榜",
-      "displayName": "下部按钮1_0000s_0001_排行榜",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 129,
-        "trimY": 1313,
-        "width": 134,
-        "height": 47,
-        "rawWidth": 134,
-        "rawHeight": 47,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "1c858": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@1c858",
-      "id": "1c858",
-      "name": "下部按钮1_0000s_0002_充值",
-      "displayName": "下部按钮1_0000s_0002_充值",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": true,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 707,
-        "trimY": 678,
-        "width": 91,
-        "height": 48,
-        "rawWidth": 91,
-        "rawHeight": 48,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "931c7": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@931c7",
-      "id": "931c7",
-      "name": "下部按钮1_0000s_0003_图层-51",
-      "displayName": "下部按钮1_0000s_0003_图层-51",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": true,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 163,
-        "trimY": 549,
-        "width": 762,
-        "height": 141,
-        "rawWidth": 762,
-        "rawHeight": 141,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 295,
-        "borderRight": 295,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "f66a8": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@f66a8",
-      "id": "f66a8",
-      "name": "代币",
-      "displayName": "代币",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 537,
-        "trimY": 1179,
-        "width": 58,
-        "height": 57,
-        "rawWidth": 58,
-        "rawHeight": 57,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "a8177": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@a8177",
-      "id": "a8177",
-      "name": "全屏半透明遮罩",
-      "displayName": "全屏半透明遮罩",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 315,
-        "trimY": 1315,
-        "width": 40,
-        "height": 40,
-        "rawWidth": 40,
-        "rawHeight": 40,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "c97d3": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@c97d3",
-      "id": "c97d3",
-      "name": "图层-52_0000_图层-52",
-      "displayName": "图层-52_0000_图层-52",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 1,
-        "trimY": 1,
-        "width": 740,
-        "height": 181,
-        "rawWidth": 740,
-        "rawHeight": 181,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "ee3e5": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@ee3e5",
-      "id": "ee3e5",
-      "name": "战力升级_0000s_0014_图层-53-拷贝-3",
-      "displayName": "战力升级_0000s_0014_图层-53-拷贝-3",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": true,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 692,
-        "trimY": 1021,
-        "width": 122,
-        "height": 45,
-        "rawWidth": 122,
-        "rawHeight": 45,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "afb7c": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@afb7c",
-      "id": "afb7c",
-      "name": "战力升级_0000s_0015_圆角矩形-7-拷贝",
-      "displayName": "战力升级_0000s_0015_圆角矩形-7-拷贝",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": true,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 306,
-        "trimY": 549,
-        "width": 700,
-        "height": 57,
-        "rawWidth": 700,
-        "rawHeight": 57,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "bb1d0": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@bb1d0",
-      "id": "bb1d0",
-      "name": "按钮_0000s_0000_代币",
-      "displayName": "按钮_0000s_0000_代币",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 365,
-        "trimY": 1191,
-        "width": 168,
-        "height": 62,
-        "rawWidth": 168,
-        "rawHeight": 62,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "6e881": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@6e881",
-      "id": "6e881",
-      "name": "按钮_0000s_0001_金币",
-      "displayName": "按钮_0000s_0001_金币",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 537,
-        "trimY": 704,
-        "width": 168,
-        "height": 62,
-        "rawWidth": 168,
-        "rawHeight": 62,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "0665f": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@0665f",
-      "id": "0665f",
-      "name": "按钮_0000s_0002_签到",
-      "displayName": "按钮_0000s_0002_签到",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": true,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 694,
-        "trimY": 507,
-        "width": 87,
-        "height": 84,
-        "rawWidth": 87,
-        "rawHeight": 84,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "a2bfe": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@a2bfe",
-      "id": "a2bfe",
-      "name": "按钮_0009_原子弹气球",
-      "displayName": "按钮_0009_原子弹气球",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 408,
-        "trimY": 549,
-        "width": 127,
-        "height": 181,
-        "rawWidth": 127,
-        "rawHeight": 181,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "010ed": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@010ed",
-      "id": "010ed",
-      "name": "按钮_0010_炮弹气球-拷贝",
-      "displayName": "按钮_0010_炮弹气球-拷贝",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 408,
-        "trimY": 732,
-        "width": 126,
-        "height": 169,
-        "rawWidth": 126,
-        "rawHeight": 169,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
-    "769ca": {
-      "importer": "sprite-frame",
-      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@769ca",
-      "id": "769ca",
-      "name": "按钮_0011_炮弹气球",
-      "displayName": "按钮_0011_炮弹气球",
-      "ver": "1.0.12",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "trimType": "auto",
-        "trimThreshold": 1,
-        "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 409,
-        "trimY": 903,
-        "width": 126,
-        "height": 163,
-        "rawWidth": 126,
-        "rawHeight": 163,
-        "borderTop": 0,
-        "borderBottom": 0,
-        "borderLeft": 0,
-        "borderRight": 0,
-        "spriteType": "normal",
-        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
-      }
-    },
     "79451": {
       "importer": "sprite-frame",
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@79451",
       "id": "79451",
       "name": "消息提示底",
-      "displayName": "消息提示底",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -565,7 +37,773 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "9e5d2": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@9e5d2",
+      "id": "9e5d2",
+      "name": "logo",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 163,
+        "trimY": 184,
+        "width": 570,
+        "height": 321,
+        "rawWidth": 570,
+        "rawHeight": 321,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "4072b": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@4072b",
+      "id": "4072b",
+      "name": "下部按钮1_0000s_0000_战机升级",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 80,
+        "trimY": 1185,
+        "width": 178,
+        "height": 47,
+        "rawWidth": 178,
+        "rawHeight": 47,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "2170b": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@2170b",
+      "id": "2170b",
+      "name": "下部按钮1_0000s_0001_排行榜",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 129,
+        "trimY": 1313,
+        "width": 134,
+        "height": 47,
+        "rawWidth": 134,
+        "rawHeight": 47,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "1c858": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@1c858",
+      "id": "1c858",
+      "name": "下部按钮1_0000s_0002_充值",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 707,
+        "trimY": 678,
+        "width": 91,
+        "height": 48,
+        "rawWidth": 91,
+        "rawHeight": 48,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "931c7": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@931c7",
+      "id": "931c7",
+      "name": "下部按钮1_0000s_0003_图层-51",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 163,
+        "trimY": 549,
+        "width": 762,
+        "height": 141,
+        "rawWidth": 762,
+        "rawHeight": 141,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 295,
+        "borderRight": 295,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "f66a8": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@f66a8",
+      "id": "f66a8",
+      "name": "代币",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 537,
+        "trimY": 1179,
+        "width": 58,
+        "height": 57,
+        "rawWidth": 58,
+        "rawHeight": 57,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "a8177": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@a8177",
+      "id": "a8177",
+      "name": "全屏半透明遮罩",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 315,
+        "trimY": 1315,
+        "width": 40,
+        "height": 40,
+        "rawWidth": 40,
+        "rawHeight": 40,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "c97d3": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@c97d3",
+      "id": "c97d3",
+      "name": "图层-52_0000_图层-52",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 1,
+        "width": 740,
+        "height": 181,
+        "rawWidth": 740,
+        "rawHeight": 181,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "ee3e5": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@ee3e5",
+      "id": "ee3e5",
+      "name": "战力升级_0000s_0014_图层-53-拷贝-3",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 692,
+        "trimY": 1021,
+        "width": 122,
+        "height": 45,
+        "rawWidth": 122,
+        "rawHeight": 45,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "afb7c": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@afb7c",
+      "id": "afb7c",
+      "name": "战力升级_0000s_0015_圆角矩形-7-拷贝",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 306,
+        "trimY": 549,
+        "width": 700,
+        "height": 57,
+        "rawWidth": 700,
+        "rawHeight": 57,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "bb1d0": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@bb1d0",
+      "id": "bb1d0",
+      "name": "按钮_0000s_0000_代币",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 365,
+        "trimY": 1191,
+        "width": 168,
+        "height": 62,
+        "rawWidth": 168,
+        "rawHeight": 62,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "6e881": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@6e881",
+      "id": "6e881",
+      "name": "按钮_0000s_0001_金币",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 537,
+        "trimY": 704,
+        "width": 168,
+        "height": 62,
+        "rawWidth": 168,
+        "rawHeight": 62,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "0665f": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@0665f",
+      "id": "0665f",
+      "name": "按钮_0000s_0002_签到",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 694,
+        "trimY": 507,
+        "width": 87,
+        "height": 84,
+        "rawWidth": 87,
+        "rawHeight": 84,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "a2bfe": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@a2bfe",
+      "id": "a2bfe",
+      "name": "按钮_0009_原子弹气球",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 408,
+        "trimY": 549,
+        "width": 127,
+        "height": 181,
+        "rawWidth": 127,
+        "rawHeight": 181,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "010ed": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@010ed",
+      "id": "010ed",
+      "name": "按钮_0010_炮弹气球-拷贝",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 408,
+        "trimY": 732,
+        "width": 126,
+        "height": 169,
+        "rawWidth": 126,
+        "rawHeight": 169,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
+      }
+    },
+    "769ca": {
+      "importer": "sprite-frame",
+      "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@769ca",
+      "id": "769ca",
+      "name": "按钮_0011_炮弹气球",
+      "displayName": "",
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 409,
+        "trimY": 903,
+        "width": 126,
+        "height": 163,
+        "rawWidth": 126,
+        "rawHeight": 163,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "spriteType": "normal",
+        "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "3910e": {
@@ -573,7 +811,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@3910e",
       "id": "3910e",
       "name": "游戏界面_0000s_0000s_0000_金币收入双倍",
-      "displayName": "游戏界面_0000s_0000s_0000_金币收入双倍",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -598,7 +836,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "6fd5d": {
@@ -606,7 +858,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@6fd5d",
       "id": "6fd5d",
       "name": "游戏界面_0000s_0001s_0000_弹药2",
-      "displayName": "游戏界面_0000s_0001s_0000_弹药2",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -631,7 +883,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "2bcd1": {
@@ -639,7 +905,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@2bcd1",
       "id": "2bcd1",
       "name": "游戏界面_0000s_0001s_0001_补给按钮",
-      "displayName": "游戏界面_0000s_0001s_0001_补给按钮",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -664,7 +930,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "9527d": {
@@ -672,7 +952,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@9527d",
       "id": "9527d",
       "name": "游戏界面_0000s_0002s_0000_弹药1",
-      "displayName": "游戏界面_0000s_0002s_0000_弹药1",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -697,7 +977,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "6e3f7": {
@@ -705,7 +999,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@6e3f7",
       "id": "6e3f7",
       "name": "游戏界面_0000s_0002s_0001_补给按钮",
-      "displayName": "游戏界面_0000s_0002s_0001_补给按钮",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -730,7 +1024,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "c2e8e": {
@@ -738,7 +1046,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@c2e8e",
       "id": "c2e8e",
       "name": "游戏界面_0000s_0003s_0000_关卡底板",
-      "displayName": "游戏界面_0000s_0003s_0000_关卡底板",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -763,7 +1071,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "75ec7": {
@@ -771,7 +1093,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@75ec7",
       "id": "75ec7",
       "name": "游戏界面_0000s_0003s_0000s_0000_图层-502-拷贝-2",
-      "displayName": "游戏界面_0000s_0003s_0000s_0000_图层-502-拷贝-2",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -796,7 +1118,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "999fa": {
@@ -804,7 +1140,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@999fa",
       "id": "999fa",
       "name": "游戏界面_0000s_0003s_0000s_0001_图层-502-拷贝",
-      "displayName": "游戏界面_0000s_0003s_0000s_0001_图层-502-拷贝",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -829,7 +1165,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "bbe3c": {
@@ -837,7 +1187,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@bbe3c",
       "id": "bbe3c",
       "name": "游戏界面_0000s_0003s_0000s_0002_震动",
-      "displayName": "游戏界面_0000s_0003s_0000s_0002_震动",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -862,7 +1212,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "cffca": {
@@ -870,7 +1234,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@cffca",
       "id": "cffca",
       "name": "游戏界面_0000s_0003s_0000s_0003_声音",
-      "displayName": "游戏界面_0000s_0003s_0000s_0003_声音",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -895,7 +1259,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "b4e9d": {
@@ -903,7 +1281,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@b4e9d",
       "id": "b4e9d",
       "name": "游戏界面_0000s_0003s_0001s_0000_图层-15-拷贝",
-      "displayName": "游戏界面_0000s_0003s_0001s_0000_图层-15-拷贝",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -928,7 +1306,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "bb25b": {
@@ -936,7 +1328,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@bb25b",
       "id": "bb25b",
       "name": "游戏界面_0000s_0003s_0001s_0001_代币",
-      "displayName": "游戏界面_0000s_0003s_0001s_0001_代币",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -961,7 +1353,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "d82cb": {
@@ -969,7 +1375,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@d82cb",
       "id": "d82cb",
       "name": "游戏界面_0000s_0003s_0001s_0013_图层-17-拷贝-4",
-      "displayName": "游戏界面_0000s_0003s_0001s_0013_图层-17-拷贝-4",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -994,7 +1400,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "f2bec": {
@@ -1002,7 +1422,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@f2bec",
       "id": "f2bec",
       "name": "游戏界面_0000s_0003s_0002s_0000_币-拷贝",
-      "displayName": "游戏界面_0000s_0003s_0002s_0000_币-拷贝",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -1027,7 +1447,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "15b38": {
@@ -1035,7 +1469,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@15b38",
       "id": "15b38",
       "name": "游戏界面_0000s_0003s_0002s_0012_图层-17-拷贝-3",
-      "displayName": "游戏界面_0000s_0003s_0002s_0012_图层-17-拷贝-3",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -1060,7 +1494,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "fa8f5": {
@@ -1068,7 +1516,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@fa8f5",
       "id": "fa8f5",
       "name": "游戏界面_0000s_0003s_0004s_0001_图层-23",
-      "displayName": "游戏界面_0000s_0003s_0004s_0001_图层-23",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -1093,7 +1541,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "fae43": {
@@ -1101,7 +1563,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@fae43",
       "id": "fae43",
       "name": "游戏界面_0000s_0003s_0004s_0002_图层-17",
-      "displayName": "游戏界面_0000s_0003s_0004s_0002_图层-17",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -1126,7 +1588,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "c4c3a": {
@@ -1134,7 +1610,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@c4c3a",
       "id": "c4c3a",
       "name": "游戏界面_0000s_0004s_0000_炸弹",
-      "displayName": "游戏界面_0000s_0004s_0000_炸弹",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -1159,7 +1635,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "6cf8b": {
@@ -1167,7 +1657,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@6cf8b",
       "id": "6cf8b",
       "name": "游戏界面_0000s_0004s_0001_护盾",
-      "displayName": "游戏界面_0000s_0004s_0001_护盾",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -1192,7 +1682,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "bcd85": {
@@ -1200,7 +1704,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@bcd85",
       "id": "bcd85",
       "name": "游戏界面_0000s_0004s_0002_暂停按钮",
-      "displayName": "游戏界面_0000s_0004s_0002_暂停按钮",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -1225,7 +1729,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "34feb": {
@@ -1233,7 +1751,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@34feb",
       "id": "34feb",
       "name": "游戏界面_0000s_0004s_0003_进行按钮",
-      "displayName": "游戏界面_0000s_0004s_0003_进行按钮",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -1258,7 +1776,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "f6133": {
@@ -1266,7 +1798,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@f6133",
       "id": "f6133",
       "name": "游戏界面_0000s_0004s_0004_关闭按钮",
-      "displayName": "游戏界面_0000s_0004s_0004_关闭按钮",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -1291,7 +1823,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "1f7d6": {
@@ -1299,7 +1845,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@1f7d6",
       "id": "1f7d6",
       "name": "游戏界面_0000s_0004s_0005_进度条",
-      "displayName": "游戏界面_0000s_0004s_0005_进度条",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -1324,7 +1870,21 @@
         "borderRight": 24,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "15d6f": {
@@ -1332,7 +1892,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@15d6f",
       "id": "15d6f",
       "name": "游戏界面_0000s_0004s_0006_进度槽",
-      "displayName": "游戏界面_0000s_0004s_0006_进度槽",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -1357,7 +1917,21 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     },
     "795d0": {
@@ -1365,7 +1939,7 @@
       "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29@795d0",
       "id": "795d0",
       "name": "金币",
-      "displayName": "金币",
+      "displayName": "",
       "ver": "1.0.12",
       "imported": true,
       "files": [
@@ -1390,13 +1964,28 @@
         "borderRight": 0,
         "spriteType": "normal",
         "imageUuidOrDatabaseUri": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
-        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
+        "atlasUuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true
       }
     }
   },
   "userData": {
     "atlasTextureName": "UI其他.png",
     "format": 3,
-    "textureUuid": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a"
+    "textureUuid": "61f6dd6b-6f31-4336-b4f0-be31e322be4b@6c48a",
+    "uuid": "0a273b6e-0ad9-4920-8c5c-0be4b4680c29"
   }
 }

@@ -28,12 +28,15 @@ export default class FormationAirSpace extends PrefabsController {
 
   // shieldPool: cc.NodePool = null;
   aircraft: cc.Node = null;
-  config: IAircraftConfig;
   aircraftResetPosition: cc.Vec3;
   aircraftStartPosition: cc.Vec3;
   fingerStartPosition: cc.Vec3;
 
   private _touchID = null;
+
+  get config(): IAircraftConfig {
+    return $.configs.aircrafts[$.state.aircraftLevel];
+  }
 
   onLoad() {
     $.ctx.formation = this;
@@ -44,18 +47,12 @@ export default class FormationAirSpace extends PrefabsController {
     $.sb.on('continue', this.onContinue, this);
     $.sb.on('suspend', this.onSuspend, this);
     $.sb.on('revive', this.onRevive, this);
-    $.sb.on('user-aircraft-level-change', this.dispatchFighterAircraft, this);
     $.sb.on('start', this.dispatchFighterAircraft, this);
 
     this.hpBar.active = true;
     this.node.active = true;
 
-    this.config = $.configs.aircrafts[$.user.userAircraftLevel];
-    this.config.hp = $.state.hp;
-
-    // 计算血条
     ui(this.hpBar).width = $.configs.cocosConst.hpbarWidths.PlayerAir;
-    this.hpLabel.string = `${this.config.hp}/${this.config.hp}`;
 
     // 隐藏盾牌和翅膀
     this.shield.active = false;
@@ -65,11 +62,12 @@ export default class FormationAirSpace extends PrefabsController {
   dispatchFighterAircraft() {
     this.aircraftPlaceholder.removeAllChildren();
     this.aircraft = cc.instantiate(
-      $.ctx.prefabs.AircraftPrefabs[Number($.user.userAircraftLevel) - 1],
+      $.ctx.prefabs.AircraftPrefabs[Number($.state.aircraftLevel) - 1],
     );
     this.aircraftPlaceholder.addChild(this.aircraft);
 
     this.aircraftStartPosition = this.aircraftResetPosition = this.hero.getPosition();
+    this.updateHP();
 
     // 监听拖动事件
     this.removeDragListener();
@@ -108,7 +106,6 @@ export default class FormationAirSpace extends PrefabsController {
   }
 
   updateHP() {
-    // const total = this.config.hp;
     const total = $.state.hp;
     const rest = $.state.playerHP;
     if (rest > 0) {
@@ -168,7 +165,7 @@ export default class FormationAirSpace extends PrefabsController {
     this.listenDrag();
     this.hpBar.parent.active = true;
     let anim = this.aircraft.getComponent(cc.Animation);
-    let animName = 'Flying' + $.user.userAircraftLevel;
+    let animName = 'Flying' + $.state.aircraftLevel;
     anim.play(animName);
   }
 

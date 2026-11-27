@@ -3,6 +3,7 @@ import * as $ from '../global';
 import SBTaskManager from './SBTaskManager';
 import SBEventManager from './SBEventManager';
 import observeScreen from './observeScreen';
+import { battleSession, soloScores } from '../../runtime/battle-session';
 
 const taskMgr = new SBTaskManager();
 const eventMgr = new SBEventManager();
@@ -57,7 +58,6 @@ function createTasks() {
 
 function createEvents() {
   [
-    'user-aircraft-level-change',
     'start',
     'score',
     'amount-change',
@@ -112,9 +112,7 @@ function switchMode(mode: gameMode = 'pass') {
 function pass() {
   if ($.state.playerHP > 0) {
     const hp = $.state.hp;
-    $.state.hp = Math.floor(
-      $.configs.aircrafts[$.user.userAircraftLevel].hp * $.state.factor.playerHPCoefficientOfLevel,
-    );
+    $.state.hp = Math.floor($.state.aircraftBaseHP * $.state.factor.playerHPCoefficientOfLevel);
     $.state.hpIncreasement = $.state.hp - hp;
 
     switchMode('integral');
@@ -131,6 +129,7 @@ function _continue() {
 
 function suspend() {
   if ($.state.playerHP <= 0) {
+    if (battleSession.mode === 'solo') soloScores.save($.state.score);
     eventMgr.dispatchEvent('suspend');
     $.helper.vibrate();
   }
@@ -143,8 +142,13 @@ function revive() {
 
 function exit() {
   if (cc.director.getScene().name === 'Game') {
+    if (!battleSession.finish()) return;
     $.helper.clearAllPool();
-    void $.http.postScore().catch((error) => console.error('score_submit_failed', error));
+    if (battleSession.mode === 'solo') {
+      soloScores.save($.state.score);
+    } else {
+      void $.http.postScore().catch((error) => console.error('score_submit_failed', error));
+    }
     $.state.reset();
     $.ctx.tops.onExit();
     eventMgr.dispatchEvent('over');
